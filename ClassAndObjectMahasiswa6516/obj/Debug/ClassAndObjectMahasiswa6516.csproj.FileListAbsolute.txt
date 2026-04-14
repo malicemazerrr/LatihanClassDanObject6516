@@ -1,0 +1,8 @@
+D:\25.11.6516\ClassAndObjectMahasiswa6516\bin\Debug\ClassAndObjectMahasiswa6516.exe.config
+D:\25.11.6516\ClassAndObjectMahasiswa6516\bin\Debug\ClassAndObjectMahasiswa6516.exe
+D:\25.11.6516\ClassAndObjectMahasiswa6516\bin\Debug\ClassAndObjectMahasiswa6516.pdb
+D:\25.11.6516\ClassAndObjectMahasiswa6516\obj\Debug\ClassAndObjectMahasiswa6516.csproj.AssemblyReference.cache
+D:\25.11.6516\ClassAndObjectMahasiswa6516\obj\Debug\ClassAndObjectMahasiswa6516.csproj.SuggestedBindingRedirects.cache
+D:\25.11.6516\ClassAndObjectMahasiswa6516\obj\Debug\ClassAndObjectMahasiswa6516.csproj.CoreCompileInputs.cache
+D:\25.11.6516\ClassAndObjectMahasiswa6516\obj\Debug\ClassAndObjectMahasiswa6516.exe
+D:\25.11.6516\ClassAndObjectMahasiswa6516\obj\Debug\ClassAndObjectMahasiswa6516.pdb
